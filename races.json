@@ -1,0 +1,137 @@
+{
+    "Human": {
+        "race": "Human",
+        "attribute_modifiers": {
+            "Strength": 0,
+            "Agility": 0,
+            "Vigor": 0,
+            "Smarts": 0,
+            "Spirit": 0,
+            "Pace": 0,
+            "Toughness": 0
+        },
+        "description": "Humans are adaptable and versatile, with no inherent racial bonuses. They can choose any race's traits.",
+        "Hindrance": "None",
+        "Edges": "None"
+    },
+    "Elf": {
+        "race": "Elf",
+        "attribute_modifiers": {
+            "Strength": 0,
+            "Agility": 4,
+            "Smarts": 0,
+            "Spirit": 0,
+            "Pace": 0,
+            "Vigor": 0,
+            "Toughness": 0
+        },
+        "Hindrance": "All Thumbs",
+        "Edges": "Low Light Vision",
+        "description": "Elves are agile, intelligent, and have a deep connection to nature and magic."
+    },
+    "Dwarf": {
+        "race": "Dwarf",
+        "attribute_modifiers": {
+            "Strength": 0,
+            "Agility": 0,
+            "Smarts": 0,
+            "Spirit": 0,
+            "Vigor": 6,
+            "Pace": -1,
+            "Toughness": 0
+        },
+        "Hindrance": "Reduced Pace",
+        "Edges": "Low Light Vision",
+        "description": "Dwarves are strong, resilient, and skilled in mining, crafting, and combat."
+    },
+    "Halfling": {
+        "race": "Halfling",
+        "attribute_modifiers": {
+            "Strength": 0,
+            "Agility": 0,
+            "Vigor": 0,
+            "Smarts": 0,
+            "Spirit": 6,
+            "Pace": -1,
+            "Toughness": 0
+        },
+        "Hindrance": "Reduced Pace",
+        "Edges": "Luck",
+        "description": "Halflings are quick, clever, and have a knack for survival and luck."
+    },
+    "Gnome": {
+        "race": "Gnome",
+        "attribute_modifiers": {
+            "Strength": 0,
+            "Agility": 0,
+            "Vigor": 0,
+            "Smarts": 6,
+            "Pace": -1,
+            "Spirit": 0,
+            "Toughness": 0
+        },
+        "Hindrance": "Reduced Pace",
+        "Edges": "Low Light Vision",
+        "description": "Gnomes are curious, inventive, and often excel in magic and engineering."
+    },
+    "Half-Elf": {
+        "race": "Half-Elf",
+        "attribute_modifiers": {
+            "Strength": 0,
+            "Agility": 6,
+            "Vigor": 0,
+            "Smarts": 0,
+            "Spirit": 0,
+            "Pace": 0,
+            "Toughness": 0
+        },
+        "Hindrance": "Outsider",
+        "Edges": "Low Light Vision",
+        "description": "Half-Elves are a blend of human and elven traits, with heightened charisma and intelligence."
+    },
+    "Half-Orc": {
+        "race": "Half-Orc",
+        "attribute_modifiers": {
+            "Strength": 0,
+            "Agility": 0,
+            "Vigor": 6,
+            "Smarts": 0,
+            "Spirit": 0,
+            "Pace": 0,
+            "Toughness": 0
+        },
+        "Hindrance": "Outsider",
+        "Edges": "Hardened",
+        "description": "Half-Orcs are fierce and strong, with a natural affinity for combat and resilience."
+    },
+    "Dragonborn": {
+        "race": "Dragonborn",
+        "attribute_modifiers": {
+            "Strength": 0,
+            "Agility": 0,
+            "Vigor": 0,
+            "Smarts": 0,
+            "Spirit": 0,
+            "Pace": 0,
+            "Toughness": 2,
+        },
+        "Hindrance": "Cold Blooded",
+        "Edges": "Breath Weapon",
+        "description": "Dragonborn are proud and fiery, with a deep connection to dragons and a love for battle."
+    },
+    "Goliath": {
+        "race": "Goliath",
+        "attribute_modifiers": {
+            "Strength": 6,
+            "Agility": 0,
+            "Vigor": 0,
+            "Smarts": 0,
+            "Spirit": 0,
+            "Pace": 0,
+            "Toughness": 0
+        },
+        "Hindrance": "Big",
+        "Edges": "Very Strong",
+        "description": "Goliaths are mountain-dwelling warriors with immense strength and resilience."
+    }
+}

@@ -1,0 +1,198 @@
+ {
+    "Blacksmith": {
+        "weapon": "Warhammer",
+        "trade_goods": ["Iron bars", "Steel blades", "Forged tools"]
+    },
+    "Farmer": {
+        "weapon": "Scythe",
+        "trade_goods": ["Grain", "Vegetables", "Wool"]
+    },
+    "Weaver": {
+        "weapon": "Scissors",
+        "trade_goods": ["Cloth", "Yarn", "Wool"]
+    },
+    "Carpenter": {
+        "weapon": "Axe",
+        "trade_goods": ["Wood", "Furniture", "Tools"]
+    },
+    "Baker": {
+        "weapon": "Knife",
+        "trade_goods": ["Bread", "Flour", "Pastries"]
+    },
+    "Healer": {
+        "weapon": "Scalpel",
+        "trade_goods": ["Herbs", "Salves", "Potions"]
+    },
+    "Scribe": {
+        "weapon": "Quill",
+        "trade_goods": ["Parchment", "Ink", "Books"]
+    },
+    "Shepherd": {
+        "weapon": "Shepherd's Crook",
+        "trade_goods": ["Wool", "Cheese", "Milk"]
+    },
+    "Potter": {
+        "weapon": "Chisel",
+        "trade_goods": ["Pottery", "Clay", "Glaze"]
+    },
+    "Miller": {
+        "weapon": "Sickle",
+        "trade_goods": ["Flour", "Grain", "Beer"]
+    },
+    "Tailor": {
+        "weapon": "Needle",
+        "trade_goods": ["Fabric", "Clothing", "Thread"]
+    },
+    "Hunter": {
+        "weapon": "Bow and Arrows",
+        "trade_goods": ["Game", "Furs", "Arrows"]
+    },
+    "Fisherman": {
+        "weapon": "Fishing Rod",
+        "trade_goods": ["Fish", "Salt", "Nets"]
+    },
+    "Miner": {
+        "weapon": "Pickaxe",
+        "trade_goods": ["Ore", "Gems", "Coal"]
+    },
+    "Cooper": {
+        "weapon": "Mallet",
+        "trade_goods": ["Barrels", "Casks", "Wood"]
+    },
+    "Tanner": {
+        "weapon": "Knife",
+        "trade_goods": ["Leather", "Hides", "Tanning Salts"]
+    },
+    "Herdsman": {
+        "weapon": "Staff",
+        "trade_goods": ["Meat", "Hides", "Wool"]
+    },
+    "Cartographer": {
+        "weapon": "Compass",
+        "trade_goods": ["Maps", "Parchment", "Ink"]
+    },
+    "Cartwright": {
+        "weapon": "Hammer",
+        "trade_goods": ["Wagons", "Wheels", "Wood"]
+    },
+    "Cobbler": {
+        "weapon": "Needle",
+        "trade_goods": ["Shoes", "Leather", "Thread"]
+    },
+    "Glassblower": {
+        "weapon": "Blowpipe",
+        "trade_goods": ["Glass", "Mirrors", "Glassware"]
+    },
+    "Tinsmith": {
+        "weapon": "Hammer",
+        "trade_goods": ["Tinware", "Tools", "Metal"]
+    },
+    "Herbalist": {
+        "weapon": "Mortar and Pestle",
+        "trade_goods": ["Herbs", "Poultices", "Tinctures"]
+    },
+    "Bone-setter": {
+        "weapon": "Splint",
+        "trade_goods": ["Splints", "Bandages", "Herbs"]
+    },
+    "Midwife": {
+        "weapon": "Needle",
+        "trade_goods": ["Herbs", "Bandages", "Baby Clothes"]
+    },
+    "Squire": {
+        "weapon": "Dagger",
+        "trade_goods": ["Armor", "Weapons", "Supplies"]
+    },
+    "Servant": {
+        "weapon": "Knife",
+        "trade_goods": ["Food", "Cleaning Supplies", "Cloth"]
+    },
+    "Laborer": {
+        "weapon": "Pickaxe",
+        "trade_goods": ["Stone", "Wood", "Tools"]
+    },
+    "Dyer": {
+        "weapon": "Brush",
+        "trade_goods": ["Dyed Cloth", "Dyes", "Wool"]
+    },
+    "Fuller": {
+        "weapon": "Fuller's Stick",
+        "trade_goods": ["Cloth", "Wool", "Dyes"]
+    },
+    "Leatherworker": {
+        "weapon": "Knife",
+        "trade_goods": ["Leather Goods", "Belts", "Harnesses"]
+    },
+    "Furrier": {
+        "weapon": "Needle",
+        "trade_goods": ["Furs", "Clothing", "Thread"]
+    },
+    "Bookbinder": {
+        "weapon": "Knife",
+        "trade_goods": ["Books", "Leather", "Paper"]
+    },
+    "Glazier": {
+        "weapon": "Hammer",
+        "trade_goods": ["Glass", "Mirrors", "Tools"]
+    },
+    "Saddler": {
+        "weapon": "Knife",
+        "trade_goods": ["Saddles", "Harnesses", "Leather"]
+    },
+    "Wheelwright": {
+        "weapon": "Hammer",
+        "trade_goods": ["Wheels", "Axles", "Wood"]
+    },
+    "Mason": {
+        "weapon": "Chisel",
+        "trade_goods": ["Stone", "Tools", "Mortar"]
+    },
+    "Bricklayer": {
+        "weapon": "Trowel",
+        "trade_goods": ["Bricks", "Mortar", "Tools"]
+    },
+    "Farrier": {
+        "weapon": "Hoof Knife",
+        "trade_goods": ["Horseshoes", "Leather", "Tools"]
+    },
+    "Shipwright": {
+        "weapon": "Saw",
+        "trade_goods": ["Timber", "Sails", "Tools"]
+    },
+    "Navigator": {
+        "weapon": "Compass",
+        "trade_goods": ["Maps", "Charts", "Navigational Tools"]
+    },
+    "Cook": {
+        "weapon": "Knife",
+        "trade_goods": ["Food", "Spices", "Ingredients"]
+    },
+    "Butcher": {
+        "weapon": "Cleaver",
+        "trade_goods": ["Meat", "Bones", "Offal"]
+    },
+    "Fishmonger": {
+        "weapon": "Net",
+        "trade_goods": ["Fish", "Salt", "Spices"]
+    },
+    "Peddler": {
+        "weapon": "Bag",
+        "trade_goods": ["Goods", "Trinkets", "Food"]
+    },
+    "Merchant": {
+        "weapon": "Ledger",
+        "trade_goods": ["Goods", "Money", "Spices"]
+    },
+    "Watchman": {
+        "weapon": "Torch",
+        "trade_goods": ["Torches", "Weapons", "Supplies"]
+    },
+    "Night Guard": {
+        "weapon": "Spear",
+        "trade_goods": ["Armor", "Weapons", "Supplies"]
+    },
+    "Alchemist": {
+        "weapon": "Mortar",
+        "trade_goods": ["Potions", "Elixirs", "Reagents"]
+    }
+}
