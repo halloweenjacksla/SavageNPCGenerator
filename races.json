@@ -18,7 +18,7 @@
         "race": "Elf",
         "attribute_modifiers": {
             "Strength": 0,
-            "Agility": 4,
+            "Agility": 6,
             "Smarts": 0,
             "Spirit": 0,
             "Pace": 0,
@@ -113,7 +113,7 @@
             "Smarts": 0,
             "Spirit": 0,
             "Pace": 0,
-            "Toughness": 2,
+            "Toughness": 2
         },
         "Hindrance": "Cold Blooded",
         "Edges": "Breath Weapon",
